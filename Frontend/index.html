@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca — Sistema de Préstamos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📚 Sistema de Biblioteca</h1>
+        <p>Arquitectura de Microservicios — Actividad #6</p>
+    </header>
+
+    <section id="seccion-usuarios">
+        <h2>👤 Gestión de Usuarios</h2>
+        <form id="form-usuario">
+            <h3>Registrar Nuevo Usuario</h3>
+            <input type="text" id="nombre-usuario" placeholder="Nombre completo" required>
+            <input type="email" id="correo-usuario" placeholder="Correo electrónico" required>
+            <input type="text" id="telefono-usuario" placeholder="Teléfono">
+            <button type="submit">✅ Registrar Usuario</button>
+        </form>
+        <h3>Lista de Usuarios Registrados</h3>
+        <div id="lista-usuarios" class="lista">
+            <p class="mensaje">Cargando usuarios...</p>
+        </div>
+    </section>
+
+    <section id="seccion-libros">
+        <h2>📖 Gestión de Libros</h2>
+        <form id="form-libro">
+            <h3>Registrar Nuevo Libro</h3>
+            <input type="text" id="titulo-libro" placeholder="Título del libro" required>
+            <input type="text" id="autor-libro" placeholder="Autor" required>
+            <input type="text" id="editorial-libro" placeholder="Editorial">
+            <input type="number" id="anio-libro" placeholder="Año de publicación">
+            <button type="submit">✅ Registrar Libro</button>
+        </form>
+        <h3>Libros Disponibles</h3>
+        <div id="lista-libros" class="lista">
+            <p class="mensaje">Cargando libros...</p>
+        </div>
+    </section>
+
+    <section id="seccion-prestamos">
+        <h2>📝 Gestión de Préstamos</h2>
+        <form id="form-prestamo">
+            <h3>Registrar Nuevo Préstamo</h3>
+            <input type="number" id="usuario-id-prestamo" placeholder="ID del Usuario" required>
+            <input type="number" id="libro-id-prestamo" placeholder="ID del Libro" required>
+            <button type="submit">✅ Registrar Préstamo</button>
+        </form>
+        <h3>Historial de Préstamos</h3>
+        <div id="lista-prestamos" class="lista">
+            <p class="mensaje">Cargando historial...</p>
+        </div>
+
+        <h3>↩️ Devolver Libro</h3>
+        <form id="form-devolucion">
+            <input type="number" id="prestamo-id-devolucion" placeholder="ID del Préstamo" required>
+            <button type="submit" style="background-color: #ffc107; color: #333;">↩️ Registrar Devolución</button>
+            <small>💡 Tip: Consulta el historial de préstamos para ver el ID del préstamo</small>
+        </form>
+
+        <h3>📋 Historial Completo (Préstamos y Devoluciones)</h3>
+        <div id="lista-historial" class="lista">
+            <p class="mensaje">Cargando historial...</p>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
