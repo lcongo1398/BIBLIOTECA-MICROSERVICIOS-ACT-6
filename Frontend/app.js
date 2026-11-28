@@ -1,6 +1,6 @@
 // ======================================================
 // FRONTEND COMPLETO: Cliente Web — Sistema de Biblioteca
-// Autor: [grupo 26 Luis Congo,Juan Minaya,Ricardo Alvarez]
+// Autor: [grupo App_0 Luis Congo,Juan Minaya,Ricardo Alvarez]
 // Descripción: Conecta con los 3 Microservicios mediante APIs REST
 // Incluye: CRUD completo + Devoluciones + Historial Completo
 // ======================================================

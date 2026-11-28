@@ -1,6 +1,6 @@
 // ======================================================
 // MICROSERVICIO: GESTIÓN DE LIBROS
-// Autor: [grupo 26 Luis Congo,Juan Minaya,Ricardo Alvarez]
+// Autor: [grupo App_0 Luis Congo,Juan Minaya,Ricardo Alvarez]
 // Descripción: Servicio independiente para gestionar libros
 // Puerto de ejecución: 3002
 // ======================================================

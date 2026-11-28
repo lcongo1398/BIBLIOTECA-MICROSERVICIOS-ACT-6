@@ -1,6 +1,6 @@
 // ======================================================
 // MICROSERVICIO: GESTIÓN DE PRÉSTAMOS
-// Autor: [grupo 26 Luis Congo,Juan Minaya,Ricardo Alvarez]
+// Autor: [grupo App_0 Luis Congo,Juan Minaya,Ricardo Alvarez]
 // Descripción: Servicio independiente para gestionar préstamos
 // VALIDA contra Usuarios y Libros antes de registrar
 // Puerto de ejecución: 3003
